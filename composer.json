@@ -1,6 +1,6 @@
 {
     "name": "laraxot/module_passaparola_fila5",
-    "description": "Passaparola: assistenza clienti con AI per piccole attività",
+    "description": "Modulo Passaparola per Laraxot: assistenza clienti con AI per piccole attività, risposte approvate e passaggio a un operatore umano. Laravel, Filament 5, MCP.",
     "homepage": "https://github.com/laraxot/module_passaparola_fila5",
     "license": "MIT",
     "authors": [
@@ -47,5 +47,19 @@
             "type": "path",
             "url": "../AI"
         }
+    ],
+    "keywords": [
+        "ai",
+        "customer-support",
+        "chatbot",
+        "small-business",
+        "laravel",
+        "laravel-module",
+        "filament",
+        "filament-5",
+        "laraxot",
+        "php",
+        "mcp",
+        "knowledge-base"
     ]
 }
